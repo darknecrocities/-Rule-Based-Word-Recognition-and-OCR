@@ -1,0 +1,10 @@
+# Text & data processing
+numpy
+# Image processing
+pillow
+opencv-python
+# Testing
+pytest
+pytest-cov
+# OCR library
+easyocr
